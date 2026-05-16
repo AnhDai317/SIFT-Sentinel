@@ -1,0 +1,77 @@
+# SIFT Sentinel Infrastructure
+# Chạy toàn bộ stack: docker compose up -d
+#
+# Services:
+# - loki:3100       → Nhận log từ C# backend
+# - grafana:3000    → Dashboard audit trail (admin/admin)
+# - sentinel-api:5000 → C# ASP.NET Core API
+
+services:
+
+  # LOKI: Nơi lưu trữ toàn bộ audit log
+  # Mọi hành động của AI đều được gửi về đây
+  loki:
+    image: grafana/loki:2.9.0
+    container_name: sift-loki
+    ports:
+      - "3100:3100"
+    command: -config.file=/etc/loki/local-config.yaml
+    volumes:
+      - loki-data:/loki
+    networks:
+      - sentinel-network
+    restart: unless-stopped
+
+  # GRAFANA: Dashboard visualize audit trail
+  # Judges dùng cái này để trace finding → tool execution → AI reasoning
+  grafana:
+    image: grafana/grafana:10.2.0
+    platform: linux/amd64    # <--- BẠN THÊM DÒNG NÀY VÀO
+    container_name: sift-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Viewer
+      - GF_SECURITY_ADMIN_PASSWORD=sentinel
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/dashboards:/etc/grafana/provisioning/dashboards
+      - ./grafana/datasources:/etc/grafana/provisioning/datasources
+    depends_on:
+      - loki
+    networks:
+      - sentinel-network
+    restart: unless-stopped
+
+  # SENTINEL API: C# ASP.NET Core backend
+  # Build từ Dockerfile trong src/SIFTSentinel.API
+  sentinel-api:
+    build:
+      context: ../src
+      dockerfile: Dockerfile
+    container_name: sift-sentinel-api
+    ports:
+      - "5000:5000"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5000
+      - ClaudeApiKey=${CLAUDE_API_KEY}          # Set trong .env file
+      - LokiUrl=http://loki:3100
+      - SiftToolsBasePath=/sift-tools           # Path đến EZ Tools trong SIFT
+      - MaxIterations=5
+    volumes:
+      - /cases:/cases:ro                         # Mount /cases READ-ONLY — không thể modify evidence
+    depends_on:
+      - loki
+    networks:
+      - sentinel-network
+    restart: unless-stopped
+
+volumes:
+  loki-data:
+  grafana-data:
+
+networks:
+  sentinel-network:
+    driver: bridge

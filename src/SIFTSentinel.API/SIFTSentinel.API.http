@@ -1,0 +1,6 @@
+@SIFTSentinel.API_HostAddress = http://localhost:5219
+
+GET {{SIFTSentinel.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\bin\Debug\net8.0\SIFTSentinel.Shared.deps.json
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\bin\Debug\net8.0\SIFTSentinel.Shared.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\bin\Debug\net8.0\SIFTSentinel.Shared.pdb
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.AssemblyInfoInputs.cache
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.AssemblyInfo.cs
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.csproj.CoreCompileInputs.cache
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\refint\SIFTSentinel.Shared.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\SIFTSentinel.Shared.pdb
+D:\SIFT Sentinel\src\SIFTSentinel.Shared\obj\Debug\net8.0\ref\SIFTSentinel.Shared.dll

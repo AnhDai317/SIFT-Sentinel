@@ -1,0 +1,48 @@
+{
+  "__inputs": [],
+  "__requires": [
+    { "type": "grafana", "id": "grafana", "name": "Grafana", "version": "10.3.3" },
+    { "type": "datasource", "id": "loki", "name": "Loki", "version": "1.0.0" }
+  ],
+  "title": "SIFTSentinel — Audit Trail",
+  "uid": "sift-sentinel-audit",
+  "schemaVersion": 38,
+  "version": 1,
+  "refresh": "5s",
+  "time": { "from": "now-1h", "to": "now" },
+  "panels": [
+    {
+      "type": "logs",
+      "title": "All Audit Events",
+      "gridPos": { "h": 12, "w": 24, "x": 0, "y": 0 },
+      "targets": [
+        {
+          "expr": "{app=\"sift-sentinel\"}",
+          "datasource": { "type": "loki" }
+        }
+      ]
+    },
+    {
+      "type": "logs",
+      "title": "Tool Calls",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 12 },
+      "targets": [
+        {
+          "expr": "{app=\"sift-sentinel\", eventType=\"ToolCall\"}",
+          "datasource": { "type": "loki" }
+        }
+      ]
+    },
+    {
+      "type": "logs",
+      "title": "Findings",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 12 },
+      "targets": [
+        {
+          "expr": "{app=\"sift-sentinel\", eventType=\"Finding\"}",
+          "datasource": { "type": "loki" }
+        }
+      ]
+    }
+  ]
+}

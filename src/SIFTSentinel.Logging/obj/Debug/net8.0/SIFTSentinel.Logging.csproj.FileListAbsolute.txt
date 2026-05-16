@@ -1,0 +1,15 @@
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\bin\Debug\net8.0\SIFTSentinel.Logging.deps.json
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\bin\Debug\net8.0\SIFTSentinel.Logging.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\bin\Debug\net8.0\SIFTSentinel.Logging.pdb
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\bin\Debug\net8.0\SIFTSentinel.Shared.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\bin\Debug\net8.0\SIFTSentinel.Shared.pdb
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.csproj.AssemblyReference.cache
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.GeneratedMSBuildEditorConfig.editorconfig
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.AssemblyInfoInputs.cache
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.AssemblyInfo.cs
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.csproj.CoreCompileInputs.cache
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSent.A36CD9A8.Up2Date
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\refint\SIFTSentinel.Logging.dll
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\SIFTSentinel.Logging.pdb
+D:\SIFT Sentinel\src\SIFTSentinel.Logging\obj\Debug\net8.0\ref\SIFTSentinel.Logging.dll

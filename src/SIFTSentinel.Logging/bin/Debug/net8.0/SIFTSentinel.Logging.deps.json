@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SIFTSentinel.Logging/1.0.0": {
+        "dependencies": {
+          "SIFTSentinel.Shared": "1.0.0"
+        },
+        "runtime": {
+          "SIFTSentinel.Logging.dll": {}
+        }
+      },
+      "SIFTSentinel.Shared/1.0.0": {
+        "runtime": {
+          "SIFTSentinel.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SIFTSentinel.Logging/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SIFTSentinel.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
